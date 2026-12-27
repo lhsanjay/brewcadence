@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 6,
   "grinders": [
     {
       "id": "q2",
@@ -2721,6 +2721,540 @@
       ],
       "source": "https://newharvestcoffee.com/blogs/brew-methods-and-recipes/pour-over",
       "notes": "Grind medium, like table salt. Keep the water level steady after the second pour. BrewCadence suggests 94°C and four equal top-ups about ten seconds apart. Follow the bed if it drains more slowly. Q2 clicks are a BrewCadence estimate."
+    },
+    {
+      "id": "v60-iced-partners",
+      "brewer": "V60",
+      "name": "Partners Coffee · Japanese iced flash brew",
+      "author": "Partners Coffee",
+      "dose": 20,
+      "maxDose": 30,
+      "ratio": 15,
+      "grinder": "q2",
+      "clicks": 43,
+      "temperature": 96,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded dripper • add ice to server until",
+          "water": 0.3333333333333333
+        },
+        {
+          "seconds": 15,
+          "action": "Without zeroing again, bloom to",
+          "water": 0.5333333333333333
+        },
+        {
+          "seconds": 27,
+          "action": "Stir to wet any dry grounds",
+          "water": 0.0
+        },
+        {
+          "seconds": 55,
+          "action": "Pour in circles to",
+          "water": 0.7333333333333333
+        },
+        {
+          "seconds": 95,
+          "action": "Finish pouring to",
+          "water": 1.0
+        },
+        {
+          "seconds": 195,
+          "action": "Once drained, swirl and serve over fresh ice",
+          "water": 0.0
+        }
+      ],
+      "source": "https://help.partnerscoffee.com/en-US/flash-brew-413883",
+      "notes": "For 20 g coffee, use 100 g ice and 200 g hot water. Zero the scale with the empty server and loaded dripper together. Lift the dripper, add preweighed ice and put the dripper back. Check that the scale shows the ice weight. All later targets include that ice. BrewCadence adds 15 seconds for setup. Grind medium-fine. The timer uses the midpoint of the 2:40–3:20 brew window. Q2 clicks are a BrewCadence estimate."
+    },
+    {
+      "id": "v60-iced-roasters-pack",
+      "brewer": "V60",
+      "name": "The Roasters Pack · Japanese iced long bloom",
+      "author": "The Roasters Pack",
+      "dose": 20,
+      "maxDose": 30,
+      "ratio": 17,
+      "grinder": "q2",
+      "clicks": 43,
+      "temperature": 93,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded dripper • add ice to server until",
+          "water": 0.29411764705882354
+        },
+        {
+          "seconds": 15,
+          "action": "Without zeroing again, bloom to",
+          "water": 0.47058823529411764
+        },
+        {
+          "seconds": 27,
+          "action": "Stir through the grounds",
+          "water": 0.0
+        },
+        {
+          "seconds": 75,
+          "action": "Pour to",
+          "water": 0.6470588235294118
+        },
+        {
+          "seconds": 90,
+          "action": "Stir in a cross, then circle once",
+          "water": 0.0
+        },
+        {
+          "seconds": 120,
+          "action": "Pour slowly to",
+          "water": 1.0
+        },
+        {
+          "seconds": 155,
+          "action": "Stir gently to flatten the bed",
+          "water": 0.0
+        },
+        {
+          "seconds": 255,
+          "action": "Let the last drops drain and serve",
+          "water": 0.0
+        }
+      ],
+      "source": "https://theroasterspack.com/blogs/news/how-to-make-a-japanese-iced-coffee",
+      "notes": "For 20 g coffee, use 100 g ice and 240 g hot water. Zero the scale with the empty server and loaded dripper together. Lift the dripper, add preweighed ice and put the dripper back. Check that the scale shows the ice weight. All later targets include that ice. BrewCadence adds 15 seconds for setup. Grind medium-fine. Stir across the bed in two directions after the second pour, then circle gently. Stir cues are approximate. Q2 clicks are a BrewCadence estimate."
+    },
+    {
+      "id": "v60-iced-river",
+      "brewer": "V60",
+      "name": "River Coffee · Japanese iced 50/50 split",
+      "author": "River Coffee",
+      "dose": 20,
+      "maxDose": 30,
+      "ratio": 15,
+      "grinder": "q2",
+      "clicks": 37,
+      "temperature": 95,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded dripper • add ice to server until",
+          "water": 0.5
+        },
+        {
+          "seconds": 15,
+          "action": "Without zeroing again, bloom to",
+          "water": 0.6
+        },
+        {
+          "seconds": 60,
+          "action": "Over 45 seconds pour to",
+          "water": 0.8
+        },
+        {
+          "seconds": 105,
+          "action": "Over 90 seconds pulse gently to",
+          "water": 1.0
+        },
+        {
+          "seconds": 195,
+          "action": "Finish pouring, let drain and serve over ice",
+          "water": 0.0
+        }
+      ],
+      "source": "https://www.rivercoffeeroasters.com/blogs/blog-posts/cold-brew-recipe-japanese-iced-v60",
+      "notes": "For 20 g coffee, use 150 g ice and 150 g hot water. Zero the scale with the empty server and loaded dripper together. Lift the dripper, add preweighed ice and put the dripper back. Check that the scale shows the ice weight. All later targets include that ice. BrewCadence adds 15 seconds for setup. Grind fine. Spread each pour across its full time window. BrewCadence suggests 95 °C. The timer ends at the last pour. Q2 clicks are a BrewCadence estimate."
+    },
+    {
+      "id": "kalita-wave-iced-honolulu",
+      "brewer": "Kalita Wave",
+      "name": "Honolulu Coffee · Japanese iced single pour after bloom",
+      "author": "Honolulu Coffee",
+      "dose": 24,
+      "maxDose": 24,
+      "ratio": 16.666666666666668,
+      "grinder": "q2",
+      "clicks": 43,
+      "temperature": 94,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded dripper • add ice to server until",
+          "water": 0.4
+        },
+        {
+          "seconds": 15,
+          "action": "Without zeroing again, bloom to",
+          "water": 0.5
+        },
+        {
+          "seconds": 60,
+          "action": "Over 50 seconds pour steadily to",
+          "water": 1.0
+        },
+        {
+          "seconds": 110,
+          "action": "Stir gently for 30 seconds",
+          "water": 0.0
+        },
+        {
+          "seconds": 140,
+          "action": "Stop stirring and let the bed drain",
+          "water": 0.0
+        },
+        {
+          "seconds": 210,
+          "action": "Serve over fresh ice once drained",
+          "water": 0.0
+        }
+      ],
+      "source": "https://www.honolulucoffee.com/blogs/news/brew-guide-iced-kalita",
+      "notes": "For 24 g coffee, use 160 g ice and 240 g hot water. Zero the scale with the empty server and loaded dripper together. Lift the dripper, add preweighed ice and put the dripper back. Check that the scale shows the ice weight. All later targets include that ice. BrewCadence adds 15 seconds for setup. Use a Wave 185 and a medium-fine grind. Rinse the filter separately to keep the server cool. BrewCadence uses a 40 g bloom, a 3:15 brew and a suggested 94 °C. Q2 clicks are a BrewCadence estimate."
+    },
+    {
+      "id": "kalita-wave-iced-frothy",
+      "brewer": "Kalita Wave",
+      "name": "Frothy Monkey · Japanese iced spiral pulses",
+      "author": "Frothy Monkey",
+      "dose": 33,
+      "maxDose": 33,
+      "ratio": 15.151515151515152,
+      "grinder": "q2",
+      "clicks": 43,
+      "temperature": 93,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded dripper • add ice to server until",
+          "water": 0.4
+        },
+        {
+          "seconds": 15,
+          "action": "Without zeroing again, bloom to",
+          "water": 0.54
+        },
+        {
+          "seconds": 55,
+          "action": "Spiral out from the centre to",
+          "water": 0.8
+        },
+        {
+          "seconds": 105,
+          "action": "Pour in a spiral to",
+          "water": 0.9
+        },
+        {
+          "seconds": 120,
+          "action": "Finish in 15 seconds at",
+          "water": 1.0
+        },
+        {
+          "seconds": 180,
+          "action": "When drained, swirl to melt the ice and serve",
+          "water": 0.0
+        }
+      ],
+      "source": "https://frothymonkey.com/blog/iced-kalita-wave-brewing-guide/",
+      "notes": "For 33 g coffee, use 200 g ice and 300 g hot water. Zero the scale with the empty server and loaded dripper together. Lift the dripper, add preweighed ice and put the dripper back. Check that the scale shows the ice weight. All later targets include that ice. BrewCadence adds 15 seconds for setup. Use a Wave 185, a large server and a medium-fine grind. Start in the centre and spiral out. BrewCadence uses the guide’s 40-second bloom and estimates the last two pulse times. Finish pouring within two minutes of the bloom. Q2 clicks are a BrewCadence estimate."
+    },
+    {
+      "id": "switch-iced-pair",
+      "brewer": "Hario Switch",
+      "name": "Pair Cupworks · Japanese iced immersion",
+      "author": "Pair Cupworks",
+      "dose": 22,
+      "maxDose": 25,
+      "ratio": 13.636363636363637,
+      "grinder": "q2",
+      "clicks": 43,
+      "temperature": 94,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded Switch • add ice to server until",
+          "water": 0.5,
+          "valve": "closed"
+        },
+        {
+          "seconds": 15,
+          "action": "Closed • pour quickly and evenly to",
+          "water": 1.0,
+          "valve": "closed"
+        },
+        {
+          "seconds": 75,
+          "action": "Gently stir the crust, then let it steep",
+          "water": 0.0
+        },
+        {
+          "seconds": 225,
+          "action": "Open and drain onto the ice",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 270,
+          "action": "When drained, stir until the ice melts",
+          "water": 0.0
+        }
+      ],
+      "source": "https://paircupworks.com/blogs/recipes/flash-brewed-iced-coffee-recipe",
+      "notes": "For 22 g coffee, use 150 g ice and 150 g brewing water. BrewCadence rounds the original 21.5 g dose to 22 g, keeps both water weights and suggests 94°C and 43 Q2 clicks. Allow about 45 seconds to drain. Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup."
+    },
+    {
+      "id": "switch-iced-vibrant",
+      "brewer": "Hario Switch",
+      "name": "Vibrant Coffee Roasters · Japanese iced eight-minute steep",
+      "author": "Vibrant Coffee Roasters",
+      "dose": 20,
+      "maxDose": 20,
+      "ratio": 17.5,
+      "grinder": "c40",
+      "clicks": 20,
+      "temperature": 100,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded Switch • add ice to server until",
+          "water": 0.42857142857142855,
+          "valve": "closed"
+        },
+        {
+          "seconds": 15,
+          "action": "Closed • pour fast in circles to",
+          "water": 1.0,
+          "valve": "closed"
+        },
+        {
+          "seconds": 495,
+          "action": "Open and swirl lightly to level the bed",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 555,
+          "action": "Once drained, serve over fresh ice",
+          "water": 0.0
+        }
+      ],
+      "source": "https://www.vibrantcoffeeroasters.com/switch-1",
+      "notes": "For 20 g coffee, use 150 g ice and 200 g brewing water. Use a Switch 03 for headroom. For light roasts, try 20 C40 clicks. BrewCadence suggests boiling water. Go cooler for darker roasts. Pour briskly to mix the grounds, then leave them undisturbed. Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup."
+    },
+    {
+      "id": "switch-iced-summer",
+      "brewer": "Hario Switch",
+      "name": "Daily Coffee Pour Over · Japanese iced three steeps",
+      "author": "Daily Coffee Pour Over",
+      "dose": 20,
+      "maxDose": 22,
+      "ratio": 17,
+      "grinder": "c40",
+      "clicks": 22,
+      "temperature": 90,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded Switch • add ice to server until",
+          "water": 0.47058823529411764,
+          "valve": "closed"
+        },
+        {
+          "seconds": 15,
+          "action": "Closed • wet the bed evenly to",
+          "water": 0.6029411764705882,
+          "valve": "closed"
+        },
+        {
+          "seconds": 40,
+          "action": "Open and drain the bloom",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 50,
+          "action": "Close • circle to",
+          "water": 0.8676470588235294,
+          "valve": "closed"
+        },
+        {
+          "seconds": 85,
+          "action": "Open and let the second pour drain",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 100,
+          "action": "Close • finish pouring to",
+          "water": 1.0,
+          "valve": "closed"
+        },
+        {
+          "seconds": 120,
+          "action": "Open for the last drain",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 135,
+          "action": "Once drained, stir until cold",
+          "water": 0.0
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=xeb_pDfJYJI",
+      "notes": "For 20 g coffee, use 160 g ice and 180 g brewing water. Deja Brew by WU uses 22 C40 clicks and adds ice at the end. BrewCadence puts the ice in the server first and estimates the drain and refill cues after the 25-second bloom. Let each pulse drain before closing again. Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup.",
+      "videoId": "xeb_pDfJYJI",
+      "videoAuthor": "Deja Brew by WU"
+    },
+    {
+      "id": "switch-iced-half",
+      "brewer": "Hario Switch",
+      "name": "Coffee Chronicler · Japanese iced Half & half (BrewCadence adaptation)",
+      "author": "BrewCadence",
+      "dose": 20,
+      "maxDose": 25,
+      "ratio": 16,
+      "grinder": "q2",
+      "clicks": 48,
+      "temperature": 93,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded Switch • add ice to server until",
+          "water": 0.375,
+          "valve": "open"
+        },
+        {
+          "seconds": 15,
+          "action": "Open • pour in circles to",
+          "water": 0.6875,
+          "valve": "open"
+        },
+        {
+          "seconds": 60,
+          "action": "Close • add the second half to reach",
+          "water": 1.0,
+          "valve": "closed"
+        },
+        {
+          "seconds": 135,
+          "action": "Open and drain over the ice",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 195,
+          "action": "When drained, swirl and serve",
+          "water": 0.0
+        }
+      ],
+      "source": "https://coffeechronicler.com/hario-switch/",
+      "notes": "For 20 g coffee, use 120 g ice and 200 g brewing water. Adapted from The Coffee Chronicler’s hot method. Split the brewing water equally between an open pour and a closed steep. BrewCadence suggests 48 Q2 clicks and 93°C. The video shows the hot method. Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup.",
+      "videoId": "68ZOXrXbVHc",
+      "videoAuthor": "The Coffee Chronicler"
+    },
+    {
+      "id": "switch-iced-devil",
+      "brewer": "Hario Switch",
+      "name": "Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)",
+      "author": "BrewCadence",
+      "dose": 20,
+      "maxDose": 22,
+      "ratio": 14,
+      "grinder": "q2",
+      "clicks": 40,
+      "temperature": 90,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded Switch • add ice to server until",
+          "water": 0.35714285714285715,
+          "valve": "open"
+        },
+        {
+          "seconds": 15,
+          "action": "Open • bloom at 90°C to",
+          "water": 0.5357142857142857,
+          "valve": "open"
+        },
+        {
+          "seconds": 45,
+          "action": "Stay open • pour at 90°C to",
+          "water": 0.7142857142857143
+        },
+        {
+          "seconds": 90,
+          "action": "Close • pour at 70°C to",
+          "water": 1.0,
+          "valve": "closed"
+        },
+        {
+          "seconds": 120,
+          "action": "Open to drain onto the ice",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 195,
+          "action": "When drained, swirl and serve",
+          "water": 0.0
+        }
+      ],
+      "source": "https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/",
+      "notes": "For 20 g coffee, use 100 g ice and 180 g brewing water. Adapted from Klaire’s version of Tetsu Kasuya’s hot recipe. Prepare 90°C water for both open pours and 70°C water for the final steep. BrewCadence suggests 40 Q2 clicks. The video shows the hot method. Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup.",
+      "videoId": "gC8K40kZ_6E",
+      "videoAuthor": "Tetsu Kasuya"
+    },
+    {
+      "id": "switch-iced-sherry",
+      "brewer": "Hario Switch",
+      "name": "Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)",
+      "author": "BrewCadence",
+      "dose": 16,
+      "maxDose": 20,
+      "ratio": 15,
+      "grinder": "kUltra",
+      "clicks": 70,
+      "temperature": 93,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Zero with loaded Switch • add ice to server until",
+          "water": 0.3333333333333333,
+          "valve": "open"
+        },
+        {
+          "seconds": 15,
+          "action": "Open • circle gently to",
+          "water": 0.4791666666666667,
+          "valve": "open"
+        },
+        {
+          "seconds": 45,
+          "action": "Stay open • pour in circles to",
+          "water": 0.75
+        },
+        {
+          "seconds": 75,
+          "action": "Close • pour down the centre to",
+          "water": 1.0,
+          "valve": "closed"
+        },
+        {
+          "seconds": 105,
+          "action": "Open and drain onto the ice",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 135,
+          "action": "When drained, swirl to chill and serve",
+          "water": 0.0
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=wCNxPYyGWoo",
+      "notes": "For 16 g coffee, use 80 g ice and 160 g brewing water. BrewCadence adapts Sherry Hsu’s hot Sherrycipe. Keep her timing and circular pours, then finish with a centre pour. Start at K-Ultra 7.0 and 93°C. Try a finer grind if the cup tastes thin. The Coffee Chronicler video shows the hot recipe. Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup.",
+      "videoId": "wCNxPYyGWoo",
+      "videoAuthor": "The Coffee Chronicler"
     }
   ]
 }

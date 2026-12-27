@@ -50,8 +50,9 @@ void main() {
     }
     await tester.enterText(find.byType(TextField), 'sherry');
     await tester.pumpAndSettle();
-    expect(find.textContaining('16 g   •   1:15'), findsOneWidget);
-    await tester.tap(find.textContaining('Sherry Hsu'));
+    expect(find.textContaining('16 g   •   1:15'), findsNWidgets(2));
+    expect(find.text('Sherry Hsu · Sherrycipe'), findsOneWidget);
+    await tester.tap(find.textContaining('Japanese iced Sherrycipe'));
     await tester.pumpAndSettle();
     expect(find.text('16 g coffee'), findsOneWidget);
     expect(find.text('240 g'), findsOneWidget);

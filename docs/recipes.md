@@ -2,7 +2,7 @@
 
 [← BrewCadence](../README.md#recipe-library) · [Catalog](../data/catalog.json)
 
-Each row shows the default dose, total water, starting temperature and timer length. Change the coffee weight in **Recipes** to scale every pour. Allow extra time for draining if needed.
+Each row shows the default dose, total water, starting temperature and timer length. Change the coffee weight in **Recipes** to scale every pour. For Japanese iced recipes, the water column shows ice + hot water. The timer includes 15 seconds for ice setup. Keep the ice weight on the scale throughout. Allow extra time for draining if needed.
 
 ## AeroPress
 
@@ -35,8 +35,14 @@ Each row shows the default dose, total water, starting temperature and timer len
 | [Hario UK · Steep and swirl](https://www.hario.co.uk/pages/brew-guides-switch) | 15 g | 250 g | 93 °C | 3:00 |
 | [Reddit · Four pours](https://www.reddit.com/r/pourover/comments/1o0ltl5/) | 20 g | 300 g | 92 °C | 2:40 |
 | [Reddit · Split bloom](https://www.reddit.com/r/pourover/comments/tc5jd1/) | 15 g | 250 g | 93 °C | 2:30 |
+| [Pair Cupworks · Japanese iced immersion](https://paircupworks.com/blogs/recipes/flash-brewed-iced-coffee-recipe) | 22 g | 150 g ice + 150 g hot | 94 °C | 4:30 |
+| [Vibrant Coffee Roasters · Japanese iced eight-minute steep](https://www.vibrantcoffeeroasters.com/switch-1) | 20 g | 150 g ice + 200 g hot | 100 °C | 9:15 |
+| [Daily Coffee Pour Over · Japanese iced three steeps](https://www.youtube.com/watch?v=xeb_pDfJYJI) | 20 g | 160 g ice + 180 g hot | 90 °C | 2:15 |
+| [Coffee Chronicler · Japanese iced Half & half (BrewCadence adaptation)](https://coffeechronicler.com/hario-switch/) | 20 g | 120 g ice + 200 g hot | 93 °C | 3:15 |
+| [Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) | 20 g | 100 g ice + 180 g hot | 90 °C | 3:15 |
+| [Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)](https://www.youtube.com/watch?v=wCNxPYyGWoo) | 16 g | 80 g ice + 160 g hot | 93 °C | 2:15 |
 
-[Step-by-step pours and valve positions for the ten sourced recipes](hario-switch.md)
+[Step-by-step pours and valve positions for ten hot and six iced recipes](hario-switch.md)
 
 ## V60
 
@@ -50,8 +56,11 @@ Each row shows the default dose, total water, starting temperature and timer len
 | [James Hoffmann · Two cups](https://mcjones.ca/docs/recipes-for-v60/) | 30 g | 500 g | 100 °C | 3:30 |
 | [Lance Hedrick · Double bloom](https://beanbook.app/recipes/lance-hedrick--lance-s-daily-two-pours-v60-recipe__b0b48d5d-e80d-4fd7-873e-c19f805d1b13) | 15 g | 250 g | 95 °C | 2:45 |
 | [Sample Coffee Roasters · Gentle circles](https://samplecoffee.com.au/brewguides/hario-v60) | 15 g | 250 g | 100 °C | 3:30 |
+| [Partners Coffee · Japanese iced flash brew](https://help.partnerscoffee.com/en-US/flash-brew-413883) | 20 g | 100 g ice + 200 g hot | 96 °C | 3:15 |
+| [The Roasters Pack · Japanese iced long bloom](https://theroasterspack.com/blogs/news/how-to-make-a-japanese-iced-coffee) | 20 g | 100 g ice + 240 g hot | 93 °C | 4:15 |
+| [River Coffee · Japanese iced 50/50 split](https://www.rivercoffeeroasters.com/blogs/blog-posts/cold-brew-recipe-japanese-iced-v60) | 20 g | 150 g ice + 150 g hot | 95 °C | 3:15 |
 
-[Step-by-step guide for the five sourced recipes](v60.md)
+[Step-by-step guide for the eight sourced recipes](v60.md)
 
 ## French press
 
@@ -95,5 +104,7 @@ Each row shows the default dose, total water, starting temperature and timer len
 | [Partners Coffee · Short pulses](https://help.partnerscoffee.com/en-US/kalita-wave-4302305) | 20 g | 320 g | 93 °C | 2:45 |
 | [Copan Coffee Roasters · Spiral pours](https://www.copancoffeeroasters.com/pages/brew-guide-kalita) | 20 g | 320 g | 96 °C | 3:00 |
 | [New Harvest Coffee · Steady level](https://newharvestcoffee.com/blogs/brew-methods-and-recipes/pour-over) | 20 g | 320 g | 94 °C | 3:30 |
+| [Honolulu Coffee · Japanese iced single pour after bloom](https://www.honolulucoffee.com/blogs/news/brew-guide-iced-kalita) | 24 g | 160 g ice + 240 g hot | 94 °C | 3:30 |
+| [Frothy Monkey · Japanese iced spiral pulses](https://frothymonkey.com/blog/iced-kalita-wave-brewing-guide/) | 33 g | 200 g ice + 300 g hot | 93 °C | 3:00 |
 
-[Step-by-step guide for the five sourced recipes](kalita-wave.md)
+[Step-by-step guide for the seven sourced recipes](kalita-wave.md)

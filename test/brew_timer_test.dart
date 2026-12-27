@@ -24,6 +24,20 @@ void main() {
     expect(BrewFrame(sherry, 16, 59).valve, Valve.open);
   });
 
+  test('iced Sherrycipe counts ice once and keeps the valve sequence', () {
+    final iced = recipes.singleWhere((r) => r.id == 'switch-iced-sherry');
+    expect(BrewFrame(iced, 16, 0).add, 80);
+    expect(BrewFrame(iced, 16, 15).add, 35);
+    expect(BrewFrame(iced, 16, 45).target, 180);
+    expect(BrewFrame(iced, 16, 74).valve, Valve.open);
+    expect(BrewFrame(iced, 16, 75).valve, Valve.closed);
+    expect(BrewFrame(iced, 16, 75).add, 60);
+    expect(BrewFrame(iced, 16, 105).valve, Valve.open);
+    expect(BrewFrame(iced, 16, 135).target, 240);
+    expect(BrewFrame(iced, 20, 0).add, 100);
+    expect(BrewFrame(iced, 20, 75).target, 300);
+  });
+
   test('every scaled recipe delivers exactly the displayed water total', () {
     for (final r in recipes) {
       for (final dose in [8, 13, r.dose, 20]) {

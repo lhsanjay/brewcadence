@@ -1,10 +1,10 @@
-# Kalita Wave · 5 sourced methods
+# Kalita Wave · 7 sourced methods
 
 [All Kalita Wave recipes](recipes.md#kalita-wave) · [BrewCadence](../README.md#recipe-library)
 
 Rinse the filter without flattening its folds. Keep the stream off the paper. The Wave 155 is the smaller model. Use a 185 for larger doses.
 
-Start the timer with the first pour. Each water target is the total on the scale. BrewCadence scales the pours when you change the dose. Use the times as guides, especially for pressing and draining.
+For hot recipes, start the timer with the first pour. For Japanese iced recipes, start with the ice step and begin pouring at 0:15. Keep the ice in the scale total. Each water target is the total on the scale. BrewCadence scales the pours when you change the dose. Use the times as guides, especially for pressing and draining.
 
 | Method | Coffee | Water | Start | Time |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,6 +13,8 @@ Start the timer with the first pour. Each water target is the total on the scale
 | [Partners Coffee · Short pulses](#kalita-wave-partners) | 20 g | 320 g | 93 °C | 2:45 |
 | [Copan Coffee Roasters · Spiral pours](#kalita-wave-copan) | 20 g | 320 g | 96 °C | 3:00 |
 | [New Harvest Coffee · Steady level](#kalita-wave-new-harvest) | 20 g | 320 g | 94 °C | 3:30 |
+| [Honolulu Coffee · Japanese iced single pour after bloom](#kalita-wave-iced-honolulu) | 24 g | 160 g ice + 240 g hot | 94 °C | 3:30 |
+| [Frothy Monkey · Japanese iced spiral pulses](#kalita-wave-iced-frothy) | 33 g | 200 g ice + 300 g hot | 93 °C | 3:00 |
 
 <a id="kalita-wave-sample-155"></a>
 
@@ -109,3 +111,41 @@ Grind medium, like table salt. Keep the water level steady after the second pour
 | 1:20 | Top up to 280 g |
 | 1:30 | Finish pouring to 320 g |
 | 3:30 | Serve once drained |
+
+<a id="kalita-wave-iced-honolulu"></a>
+
+## Honolulu Coffee · Japanese iced single pour after bloom
+
+Recipe by **Honolulu Coffee** · [Source on www.honolulucoffee.com](https://www.honolulucoffee.com/blogs/news/brew-guide-iced-kalita)
+
+**24 g coffee · 400 g total water · 1∶16.67 · 94 °C · 1Zpresso Q2 at 43 clicks**
+
+For 24 g coffee, use 160 g ice and 240 g hot water. Zero the scale with the empty server and loaded dripper together. Lift the dripper, add preweighed ice and put the dripper back. Check that the scale shows the ice weight. All later targets include that ice. BrewCadence adds 15 seconds for setup. Use a Wave 185 and a medium-fine grind. Rinse the filter separately to keep the server cool. BrewCadence uses a 40 g bloom, a 3:15 brew and a suggested 94 °C. Q2 clicks are a BrewCadence estimate.
+
+| Time | Step |
+| ---: | --- |
+| 0:00 | Zero with loaded dripper • add ice to server until 160 g |
+| 0:15 | Without zeroing again, bloom to 200 g |
+| 1:00 | Over 50 seconds pour steadily to 400 g |
+| 1:50 | Stir gently for 30 seconds |
+| 2:20 | Stop stirring and let the bed drain |
+| 3:30 | Serve over fresh ice once drained |
+
+<a id="kalita-wave-iced-frothy"></a>
+
+## Frothy Monkey · Japanese iced spiral pulses
+
+Recipe by **Frothy Monkey** · [Source on frothymonkey.com](https://frothymonkey.com/blog/iced-kalita-wave-brewing-guide/)
+
+**33 g coffee · 500 g total water · 1∶15.15 · 93 °C · 1Zpresso Q2 at 43 clicks**
+
+For 33 g coffee, use 200 g ice and 300 g hot water. Zero the scale with the empty server and loaded dripper together. Lift the dripper, add preweighed ice and put the dripper back. Check that the scale shows the ice weight. All later targets include that ice. BrewCadence adds 15 seconds for setup. Use a Wave 185, a large server and a medium-fine grind. Start in the centre and spiral out. BrewCadence uses the guide’s 40-second bloom and estimates the last two pulse times. Finish pouring within two minutes of the bloom. Q2 clicks are a BrewCadence estimate.
+
+| Time | Step |
+| ---: | --- |
+| 0:00 | Zero with loaded dripper • add ice to server until 200 g |
+| 0:15 | Without zeroing again, bloom to 270 g |
+| 0:55 | Spiral out from the centre to 400 g |
+| 1:45 | Pour in a spiral to 450 g |
+| 2:00 | Finish in 15 seconds at 500 g |
+| 3:00 | When drained, swirl to melt the ice and serve |

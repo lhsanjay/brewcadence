@@ -1,8 +1,8 @@
-# Hario Switch · 10 sourced methods
+# Hario Switch · 10 hot methods and 6 iced recipes
 
 [BrewCadence](../README.md#recipe-library) also includes Full immersion and Bloom then steep.
 
-Choose **Recipes → Hario Switch** and open the recipe menu. The scale stays at zero after taring, so each water target includes previous pours. Start the timer with the first pour. Drain times are estimates. Watch the coffee bed. Use a larger Switch for immersion volumes that exceed your cone’s capacity.
+Choose **Recipes → Hario Switch** and open the recipe menu. Each target includes previous pours. Start hot recipes with the first pour. For [Japanese iced recipes](#japanese-iced), start with the ice step. Drain times are estimates. Watch the coffee bed. Use a larger Switch for immersion volumes that exceed your cone’s capacity.
 
 BrewCadence adapts the methods below into timed prompts. Suggested temperatures, grinder conversions and estimated finish times may differ from the originals. The source links give the creator or community context.
 
@@ -18,6 +18,12 @@ BrewCadence adapts the methods below into timed prompts. Suggested temperatures,
 | [Hario UK · Steep and swirl](#method-8) | 15 g | 250 g | 93°C | [Hario UK](https://www.hario.co.uk/pages/brew-guides-switch) |
 | [Reddit · Four pours](#method-9) | 20 g | 300 g | 92°C | [r/pourover · October 2025](https://www.reddit.com/r/pourover/comments/1o0ltl5/) |
 | [Reddit · Split bloom](#method-10) | 15 g | 250 g | 93°C | [r/pourover · March 2022](https://www.reddit.com/r/pourover/comments/tc5jd1/) |
+| [Pair Cupworks · Japanese iced immersion](#switch-iced-pair) | 22 g | 150 g ice + 150 g hot | 94 °C | [Source](https://paircupworks.com/blogs/recipes/flash-brewed-iced-coffee-recipe) |
+| [Vibrant Coffee Roasters · Japanese iced eight-minute steep](#switch-iced-vibrant) | 20 g | 150 g ice + 200 g hot | 100 °C | [Source](https://www.vibrantcoffeeroasters.com/switch-1) |
+| [Daily Coffee Pour Over · Japanese iced three steeps](#switch-iced-summer) | 20 g | 160 g ice + 180 g hot | 90 °C | [Source](https://www.youtube.com/watch?v=xeb_pDfJYJI) |
+| [Coffee Chronicler · Japanese iced Half & half (BrewCadence adaptation)](#switch-iced-half) | 20 g | 120 g ice + 200 g hot | 93 °C | [Source](https://coffeechronicler.com/hario-switch/) |
+| [Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)](#switch-iced-devil) | 20 g | 100 g ice + 180 g hot | 90 °C | [Source](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) |
+| [Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)](#switch-iced-sherry) | 16 g | 80 g ice + 160 g hot | 93 °C | [Source](https://www.youtube.com/watch?v=wCNxPYyGWoo) |
 
 <a id="method-1"></a>
 
@@ -154,3 +160,95 @@ C40 at 16 clicks. Use a fast filter and two cups. Keep the cumulative water coun
 - **0:45** Over second cup, close, pour briskly and stir. Total 250 g
 - **1:45** Open and drain
 - **2:30** Blend reserved bloom to taste
+
+## Japanese iced
+
+Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup. Start the first pour at 0:15. For example, Sherrycipe starts with 80 g of ice. Pour 35 g of water to bring the scale to 115 g.
+
+<a id="switch-iced-pair"></a>
+
+### Pair Cupworks · Japanese iced immersion
+
+**22 g · 150 g ice + 150 g hot · 94 °C · 4:30** · [Source](https://paircupworks.com/blogs/recipes/flash-brewed-iced-coffee-recipe)
+
+For 22 g coffee, use 150 g ice and 150 g brewing water. BrewCadence rounds the original 21.5 g dose to 22 g, keeps both water weights and suggests 94°C and 43 Q2 clicks. Allow about 45 seconds to drain.
+
+- **0:00** Zero with loaded Switch • add ice to server until 150 g
+- **0:15** Closed • pour quickly and evenly to 300 g
+- **1:15** Gently stir the crust, then let it steep
+- **3:45** Open and drain onto the ice
+- **4:30** When drained, stir until the ice melts
+
+<a id="switch-iced-vibrant"></a>
+
+### Vibrant Coffee Roasters · Japanese iced eight-minute steep
+
+**20 g · 150 g ice + 200 g hot · 100 °C · 9:15** · [Source](https://www.vibrantcoffeeroasters.com/switch-1)
+
+For 20 g coffee, use 150 g ice and 200 g brewing water. Use a Switch 03 for headroom. For light roasts, try 20 C40 clicks. BrewCadence suggests boiling water. Go cooler for darker roasts. Pour briskly to mix the grounds, then leave them undisturbed.
+
+- **0:00** Zero with loaded Switch • add ice to server until 150 g
+- **0:15** Closed • pour fast in circles to 350 g
+- **8:15** Open and swirl lightly to level the bed
+- **9:15** Once drained, serve over fresh ice
+
+<a id="switch-iced-summer"></a>
+
+### Daily Coffee Pour Over · Japanese iced three steeps
+
+**20 g · 160 g ice + 180 g hot · 90 °C · 2:15** · [Source](https://www.youtube.com/watch?v=xeb_pDfJYJI) · [Video by Deja Brew by WU](https://www.youtube.com/watch?v=xeb_pDfJYJI)
+
+For 20 g coffee, use 160 g ice and 180 g brewing water. Deja Brew by WU uses 22 C40 clicks and adds ice at the end. BrewCadence puts the ice in the server first and estimates the drain and refill cues after the 25-second bloom. Let each pulse drain before closing again.
+
+- **0:00** Zero with loaded Switch • add ice to server until 160 g
+- **0:15** Closed • wet the bed evenly to 205 g
+- **0:40** Open and drain the bloom
+- **0:50** Close • circle to 295 g
+- **1:25** Open and let the second pour drain
+- **1:40** Close • finish pouring to 340 g
+- **2:00** Open for the last drain
+- **2:15** Once drained, stir until cold
+
+<a id="switch-iced-half"></a>
+
+### Coffee Chronicler · Japanese iced Half & half (BrewCadence adaptation)
+
+**20 g · 120 g ice + 200 g hot · 93 °C · 3:15** · [Source](https://coffeechronicler.com/hario-switch/) · [Video by The Coffee Chronicler](https://www.youtube.com/watch?v=68ZOXrXbVHc)
+
+For 20 g coffee, use 120 g ice and 200 g brewing water. Adapted from The Coffee Chronicler’s hot method. Split the brewing water equally between an open pour and a closed steep. BrewCadence suggests 48 Q2 clicks and 93°C. The video shows the hot method.
+
+- **0:00** Zero with loaded Switch • add ice to server until 120 g
+- **0:15** Open • pour in circles to 220 g
+- **1:00** Close • add the second half to reach 320 g
+- **2:15** Open and drain over the ice
+- **3:15** When drained, swirl and serve
+
+<a id="switch-iced-devil"></a>
+
+### Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)
+
+**20 g · 100 g ice + 180 g hot · 90 °C · 3:15** · [Source](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) · [Video by Tetsu Kasuya](https://www.youtube.com/watch?v=gC8K40kZ_6E)
+
+For 20 g coffee, use 100 g ice and 180 g brewing water. Adapted from Klaire’s version of Tetsu Kasuya’s hot recipe. Prepare 90°C water for both open pours and 70°C water for the final steep. BrewCadence suggests 40 Q2 clicks. The video shows the hot method.
+
+- **0:00** Zero with loaded Switch • add ice to server until 100 g
+- **0:15** Open • bloom at 90°C to 150 g
+- **0:45** Stay open • pour at 90°C to 200 g
+- **1:30** Close • pour at 70°C to 280 g
+- **2:00** Open to drain onto the ice
+- **3:15** When drained, swirl and serve
+
+<a id="switch-iced-sherry"></a>
+
+### Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)
+
+**16 g · 80 g ice + 160 g hot · 93 °C · 2:15** · [Source](https://www.youtube.com/watch?v=wCNxPYyGWoo) · [Video by The Coffee Chronicler](https://www.youtube.com/watch?v=wCNxPYyGWoo)
+
+For 16 g coffee, use 80 g ice and 160 g brewing water. BrewCadence adapts Sherry Hsu’s hot Sherrycipe. Keep her timing and circular pours, then finish with a centre pour. Start at K-Ultra 7.0 and 93°C. Try a finer grind if the cup tastes thin. The Coffee Chronicler video shows the hot recipe.
+
+- **0:00** Zero with loaded Switch • add ice to server until 80 g
+- **0:15** Open • circle gently to 115 g
+- **0:45** Stay open • pour in circles to 180 g
+- **1:15** Close • pour down the centre to 240 g
+- **1:45** Open and drain onto the ice
+- **2:15** When drained, swirl to chill and serve
