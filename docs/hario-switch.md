@@ -1,4 +1,4 @@
-# Hario Switch · 10 hot methods and 6 iced recipes
+# Hario Switch · 11 hot methods and 6 iced recipes
 
 [BrewCadence](../README.md#recipe-library) also includes Full immersion and Bloom then steep.
 
@@ -8,6 +8,7 @@ BrewCadence adapts the methods below into timed prompts. Suggested temperatures,
 
 | Method | Coffee | Water | Start | Source |
 | --- | ---: | ---: | ---: | --- |
+| [Pañña Coffee · Sunda Gesha](#panna-sunda-gesha) | 13 g | 200 g | 88°C | [Pañña Coffee on Instagram](https://www.instagram.com/p/DZ4oj5bCfaj/?hl=en&img_index=3) |
 | [Coffee Chronicler · Half & half](#method-1) | 15 g | 240 g | 93°C | [The Coffee Chronicler](https://coffeechronicler.com/hario-switch/) |
 | [Sherry Hsu · Sherrycipe](#method-2) | 16 g | 240 g | 93°C | [The Coffee Chronicler on YouTube](https://www.youtube.com/watch?v=wCNxPYyGWoo) |
 | [Coffee Chronicler · Sweet](#method-3) | 20 g | 320 g | 93°C | [The Coffee Chronicler](https://coffeechronicler.com/hario-switch/) |
@@ -24,6 +25,18 @@ BrewCadence adapts the methods below into timed prompts. Suggested temperatures,
 | [Coffee Chronicler · Japanese iced Half & half (BrewCadence adaptation)](#switch-iced-half) | 20 g | 120 g ice + 200 g hot | 93 °C | [Source](https://coffeechronicler.com/hario-switch/) |
 | [Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)](#switch-iced-devil) | 20 g | 100 g ice + 180 g hot | 90 °C | [Source](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) |
 | [Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)](#switch-iced-sherry) | 16 g | 80 g ice + 160 g hot | 93 °C | [Source](https://www.youtube.com/watch?v=wCNxPYyGWoo) |
+
+<a id="panna-sunda-gesha"></a>
+
+## Pañña Coffee · Sunda Gesha
+
+**13 g coffee · 200 g water · 88°C** · [Pañña Coffee and Dandy Sapoetro](https://www.instagram.com/p/DZ4oj5bCfaj/?hl=en&img_index=3)
+
+The original uses a UFO V3 Switch, a fast-flow paper filter, water at 60 ppm and a 1Zpresso K-Ultra at 7.0. This Hario Switch version adapts the same immersion and pour-over sequence. The 2:30 finish is a target; the source does not specify when the first drawdown ends.
+
+- **0:00** Close the valve and pour 100 g. Gently stir and skim floating grounds.
+- **1:10** Open the valve. Allow the coffee to draw down, then steadily pour the remaining 100 g, reaching 200 g total.
+- **2:30** Aim to finish; serve once drained.
 
 <a id="method-1"></a>
 

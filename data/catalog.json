@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 6,
+  "revision": 8,
   "grinders": [
     {
       "id": "q2",
@@ -1211,6 +1211,39 @@
         }
       ],
       "origin": "house"
+    },
+    {
+      "id": "hario-switch-panna-sunda-gesha",
+      "brewer": "Hario Switch",
+      "name": "Pañña Coffee · Sunda Gesha",
+      "author": "Pañña Coffee · Dandy Sapoetro",
+      "dose": 13,
+      "maxDose": 20,
+      "ratio": 15.384615384615385,
+      "grinder": "kUltra",
+      "clicks": 70,
+      "temperature": 88,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Close • pour to",
+          "water": 0.5,
+          "valve": "closed"
+        },
+        {
+          "seconds": 70,
+          "action": "Open • allow drawdown, then steadily pour to",
+          "water": 1.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 150,
+          "action": "Serve once drained",
+          "water": 0.0
+        }
+      ],
+      "source": "https://www.instagram.com/p/DZ4oj5bCfaj/?hl=en&img_index=3",
+      "notes": "After the first pour, gently stir and skim floating grounds. The original uses a UFO V3 Switch, fast-flow paper, 60 ppm water and K-Ultra 7.0. Allow the first pour to draw down before adding the remaining water; 2:30 is the target finish, not a fixed drawdown time."
     },
     {
       "id": "hario-switch-sherry-hsu-sherrycipe",

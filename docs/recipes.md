@@ -23,6 +23,7 @@ Each row shows the default dose, total water, starting temperature and timer len
 
 | Recipe | Coffee | Water | Start | Time |
 | --- | ---: | ---: | ---: | ---: |
+| [Pañña Coffee · Sunda Gesha](https://www.instagram.com/p/DZ4oj5bCfaj/?hl=en&img_index=3) | 13 g | 200 g | 88 °C | 2:30 |
 | [Coffee Chronicler · Half & half](https://coffeechronicler.com/hario-switch/) | 15 g | 240 g | 93 °C | 3:00 |
 | Full immersion | 15 g | 225 g | 94 °C | 3:30 |
 | Bloom then steep | 14 g | 210 g | 92 °C | 2:45 |
@@ -42,7 +43,7 @@ Each row shows the default dose, total water, starting temperature and timer len
 | [Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) | 20 g | 100 g ice + 180 g hot | 90 °C | 3:15 |
 | [Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)](https://www.youtube.com/watch?v=wCNxPYyGWoo) | 16 g | 80 g ice + 160 g hot | 93 °C | 2:15 |
 
-[Step-by-step pours and valve positions for ten hot and six iced recipes](hario-switch.md)
+[Step-by-step pours and valve positions for eleven hot and six iced recipes](hario-switch.md)
 
 ## V60
 
