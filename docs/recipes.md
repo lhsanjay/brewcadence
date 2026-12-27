@@ -2,7 +2,7 @@
 
 [← BrewCadence](../README.md#recipe-library) · [Catalog](../data/catalog.json)
 
-Each row shows the default dose, total water, starting temperature and timer length. Change the coffee weight in **Recipes** to scale every pour. For Japanese iced recipes, the water column shows ice + hot water. The timer includes 15 seconds for ice setup. Keep the ice weight on the scale throughout. Allow extra time for draining if needed.
+Each row shows the default dose, total water, starting temperature and timer length. Change the coffee weight in **Recipes** to scale every pour. For Japanese iced recipes, the water column shows ice + hot water. Most iced timers include 15 seconds for ice setup. Full Ice Melt adds ice during the brew instead. Keep all additions in the cumulative target. Allow extra time for draining if needed.
 
 ## AeroPress
 
@@ -36,14 +36,16 @@ Each row shows the default dose, total water, starting temperature and timer len
 | [Hario UK · Steep and swirl](https://www.hario.co.uk/pages/brew-guides-switch) | 15 g | 250 g | 93 °C | 3:00 |
 | [Reddit · Four pours](https://www.reddit.com/r/pourover/comments/1o0ltl5/) | 20 g | 300 g | 92 °C | 2:40 |
 | [Reddit · Split bloom](https://www.reddit.com/r/pourover/comments/tc5jd1/) | 15 g | 250 g | 93 °C | 2:30 |
+| [doc Hazelnut · Super Aroma & Super Simple](https://www.youtube.com/watch?v=rix6EqhNxrU) | 15 g | 240 g | 90 °C | 2:30 |
 | [Pair Cupworks · Japanese iced immersion](https://paircupworks.com/blogs/recipes/flash-brewed-iced-coffee-recipe) | 22 g | 150 g ice + 150 g hot | 94 °C | 4:30 |
 | [Vibrant Coffee Roasters · Japanese iced eight-minute steep](https://www.vibrantcoffeeroasters.com/switch-1) | 20 g | 150 g ice + 200 g hot | 100 °C | 9:15 |
 | [Daily Coffee Pour Over · Japanese iced three steeps](https://www.youtube.com/watch?v=xeb_pDfJYJI) | 20 g | 160 g ice + 180 g hot | 90 °C | 2:15 |
 | [Coffee Chronicler · Japanese iced Half & half (BrewCadence adaptation)](https://coffeechronicler.com/hario-switch/) | 20 g | 120 g ice + 200 g hot | 93 °C | 3:15 |
 | [Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) | 20 g | 100 g ice + 180 g hot | 90 °C | 3:15 |
 | [Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)](https://www.youtube.com/watch?v=wCNxPYyGWoo) | 16 g | 80 g ice + 160 g hot | 93 °C | 2:15 |
+| [doc Hazelnut · Japanese iced Full Ice Melt](https://www.youtube.com/watch?v=BtL5ZTIYY08) | 15 g | 150 g hot + 40 g brewer ice + 40 g server ice | 96 °C | 3:30 |
 
-[Step-by-step pours and valve positions for eleven hot and six iced recipes](hario-switch.md)
+[Step-by-step pours and valve positions for twelve hot and seven iced recipes](hario-switch.md)
 
 ## V60
 

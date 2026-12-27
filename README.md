@@ -23,12 +23,12 @@ BrewCadence scales a recipe to your coffee dose, suggests a grind setting and gu
 
 ## Recipe library
 
-Choose from **64 recipes across 6 brewers**. Search for **Japanese iced** under Hario Switch, V60 or Kalita Wave for eleven recipes brewed directly over ice. Select a brewer below to see all its recipes, doses and brew times.
+Choose from **66 recipes across 6 brewers**. Search for **Japanese iced** under Hario Switch, V60 or Kalita Wave for twelve iced recipes. Select a brewer below to see all its recipes, doses and brew times.
 
 | Brewer | Recipes | Try first | Time |
 | --- | ---: | --- | ---: |
 | [AeroPress](docs/recipes.md#aeropress) | 8 | Morning press | 2:00 |
-| [Hario Switch](docs/recipes.md#hario-switch) | 19 | Half & half | 3:00 |
+| [Hario Switch](docs/recipes.md#hario-switch) | 21 | Half & half | 3:00 |
 | [V60](docs/recipes.md#v60) | 11 | Three pours | 3:00 |
 | [French press](docs/recipes.md#french-press) | 8 | Classic steep | 4:30 |
 | [Clever Dripper](docs/recipes.md#clever-dripper) | 8 | Easy immersion | 3:15 |

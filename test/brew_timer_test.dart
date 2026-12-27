@@ -38,6 +38,43 @@ void main() {
     expect(BrewFrame(iced, 20, 75).target, 300);
   });
 
+  test('Full Ice Melt preserves both ice additions and immersion', () {
+    final iced = recipes.singleWhere(
+      (r) => r.id == 'switch-iced-doc-hazelnut-full-ice-melt',
+    );
+    expect(BrewFrame(iced, 15, 0).add, 150);
+    expect(BrewFrame(iced, 15, 0).valve, Valve.closed);
+    expect(BrewFrame(iced, 15, 105).add, 40);
+    expect(BrewFrame(iced, 15, 105).target, 190);
+    expect(BrewFrame(iced, 15, 135).add, 40);
+    expect(BrewFrame(iced, 15, 135).target, 230);
+    expect(BrewFrame(iced, 15, 179).valve, Valve.closed);
+    expect(BrewFrame(iced, 15, 180).valve, Valve.open);
+    expect(BrewFrame(iced, 15, 210).target, 230);
+    expect(BrewFrame(iced, 12, 0).add, 120);
+    expect(BrewFrame(iced, 12, 105).add, 32);
+    expect(BrewFrame(iced, 12, 135).add, 32);
+    expect(BrewFrame(iced, 12, 210).target, 184);
+  });
+
+  test('Super Aroma scales the two pours and preserves stir and release', () {
+    final hot = recipes.singleWhere(
+      (r) => r.id == 'hario-switch-doc-hazelnut-super-aroma',
+    );
+    expect(BrewFrame(hot, 15, 0).add, 180);
+    expect(BrewFrame(hot, 15, 0).valve, Valve.closed);
+    expect(BrewFrame(hot, 15, 25).add, 0);
+    expect(BrewFrame(hot, 15, 50).valve, Valve.closed);
+    expect(BrewFrame(hot, 15, 89).valve, Valve.closed);
+    expect(BrewFrame(hot, 15, 90).valve, Valve.open);
+    expect(BrewFrame(hot, 15, 120).add, 60);
+    expect(BrewFrame(hot, 15, 120).target, 240);
+    expect(BrewFrame(hot, 15, 120).valve, Valve.open);
+    expect(BrewFrame(hot, 12, 0).add, 144);
+    expect(BrewFrame(hot, 12, 120).add, 48);
+    expect(BrewFrame(hot, 12, 150).target, 192);
+  });
+
   test('every scaled recipe delivers exactly the displayed water total', () {
     for (final r in recipes) {
       for (final dose in [8, 13, r.dose, 20]) {
