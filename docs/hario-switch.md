@@ -1,8 +1,8 @@
-# Hario Switch · 10 hot methods and 6 iced recipes
+# Hario Switch · 11 hot methods and 7 iced recipes
 
 [BrewCadence](../README.md#recipe-library) also includes Full immersion and Bloom then steep.
 
-Choose **Recipes → Hario Switch** and open the recipe menu. Each target includes previous pours. Start hot recipes with the first pour. For [Japanese iced recipes](#japanese-iced), start with the ice step. Drain times are estimates. Watch the coffee bed. Use a larger Switch for immersion volumes that exceed your cone’s capacity.
+Choose **Recipes → Hario Switch** and open the recipe menu. Each target includes previous pours. Start hot recipes with the first pour. For most [Japanese iced recipes](#japanese-iced), start with the ice step. Full Ice Melt starts with hot water and adds ice later. Drain times are estimates. Watch the coffee bed. Use a larger Switch for immersion volumes that exceed your cone’s capacity.
 
 BrewCadence adapts the methods below into timed prompts. Suggested temperatures, grinder conversions and estimated finish times may differ from the originals. The source links give the creator or community context.
 
@@ -18,12 +18,14 @@ BrewCadence adapts the methods below into timed prompts. Suggested temperatures,
 | [Hario UK · Steep and swirl](#method-8) | 15 g | 250 g | 93°C | [Hario UK](https://www.hario.co.uk/pages/brew-guides-switch) |
 | [Reddit · Four pours](#method-9) | 20 g | 300 g | 92°C | [r/pourover · October 2025](https://www.reddit.com/r/pourover/comments/1o0ltl5/) |
 | [Reddit · Split bloom](#method-10) | 15 g | 250 g | 93°C | [r/pourover · March 2022](https://www.reddit.com/r/pourover/comments/tc5jd1/) |
+| [doc Hazelnut · Super Aroma & Super Simple](#switch-doc-hazelnut-super-aroma) | 15 g | 240 g | 90 °C | [Source video](https://www.youtube.com/watch?v=rix6EqhNxrU) |
 | [Pair Cupworks · Japanese iced immersion](#switch-iced-pair) | 22 g | 150 g ice + 150 g hot | 94 °C | [Source](https://paircupworks.com/blogs/recipes/flash-brewed-iced-coffee-recipe) |
 | [Vibrant Coffee Roasters · Japanese iced eight-minute steep](#switch-iced-vibrant) | 20 g | 150 g ice + 200 g hot | 100 °C | [Source](https://www.vibrantcoffeeroasters.com/switch-1) |
 | [Daily Coffee Pour Over · Japanese iced three steeps](#switch-iced-summer) | 20 g | 160 g ice + 180 g hot | 90 °C | [Source](https://www.youtube.com/watch?v=xeb_pDfJYJI) |
 | [Coffee Chronicler · Japanese iced Half & half (BrewCadence adaptation)](#switch-iced-half) | 20 g | 120 g ice + 200 g hot | 93 °C | [Source](https://coffeechronicler.com/hario-switch/) |
 | [Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)](#switch-iced-devil) | 20 g | 100 g ice + 180 g hot | 90 °C | [Source](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) |
 | [Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)](#switch-iced-sherry) | 16 g | 80 g ice + 160 g hot | 93 °C | [Source](https://www.youtube.com/watch?v=wCNxPYyGWoo) |
+| [doc Hazelnut · Japanese iced Full Ice Melt](#switch-iced-doc-hazelnut-full-ice-melt) | 15 g | 150 g hot + 40 g brewer ice + 40 g server ice | 96 °C | [Source](https://www.youtube.com/watch?v=BtL5ZTIYY08) |
 
 <a id="method-1"></a>
 
@@ -161,9 +163,26 @@ C40 at 16 clicks. Use a fast filter and two cups. Keep the cumulative water coun
 - **1:45** Open and drain
 - **2:30** Blend reserved bloom to taste
 
+<a id="switch-doc-hazelnut-super-aroma"></a>
+
+## doc Hazelnut · Super Aroma & Super Simple
+
+**15 g coffee · 240 g water · 90°C · 2:30 estimated** · [Source video](https://www.youtube.com/watch?v=rix6EqhNxrU)
+
+The creator brews 12.5 g coffee with 200 g water (1:16), using 150 g in a short immersion and 50 g in percolation. BrewCadence scales the two pours to 180 g and 60 g for a 15 g dose. Use CAFEC T-90 or a suitable similarly textured filter. The creator specifies 25 Comandante Tiger Shark clicks, or 27 Hammerhead/Nitro Blade clicks, and about 700 μm on the Honest Coffee Guide chart. BrewCadence references the C40 at 27 standard clicks and treats other grinder conversions as estimates. A floral or experimentally processed coffee suits the method.
+
+- **0:00** Close • pour moderately to 180 g
+- **0:25 (estimated)** Stir firmly back and forth, not in circles, until 0:50
+- **0:50** Stop stirring • keep closed and steep
+- **1:30** Open the Switch and allow the bed to drain completely
+- **2:00 (estimated)** Once drained, keep open and pour to 240 g
+- **2:30 (estimated)** Once fully drained, aerate and serve
+
+The second pour must follow a complete drawdown rather than a fixed clock time. Pause the timer or wait if necessary.
+
 ## Japanese iced
 
-Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup. Start the first pour at 0:15. For example, Sherrycipe starts with 80 g of ice. Pour 35 g of water to bring the scale to 115 g.
+For all iced recipes except Full Ice Melt, zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup. Start the first pour at 0:15. For example, Sherrycipe starts with 80 g of ice. Pour 35 g of water to bring the scale to 115 g.
 
 <a id="switch-iced-pair"></a>
 
@@ -252,3 +271,23 @@ For 16 g coffee, use 80 g ice and 160 g brewing water. BrewCadence adapts Sherry
 - **1:15** Close • pour down the centre to 240 g
 - **1:45** Open and drain onto the ice
 - **2:15** When drained, swirl to chill and serve
+
+
+<a id="switch-iced-doc-hazelnut-full-ice-melt"></a>
+
+### doc Hazelnut · Japanese iced Full Ice Melt
+
+**15 g · 150 g hot + 40 g brewer ice + 40 g server ice · 96 °C suggested · 3:30 estimated** · [Source video](https://www.youtube.com/watch?v=BtL5ZTIYY08)
+
+The source gives approximately two 40 g ice portions and 150 ml hot water for 15 g coffee (220–240 g total). BrewCadence uses 230 g, suggests 80 KINGrinder K6 clicks from calibrated zero and 96°C, and estimates the cues from the visible demonstration; the creator's exact temperatures, grind setting and timings could not be verified. The first ice portion goes into the closed brewer with the grounds, not the server. The second portion goes in the server.
+
+Zero the scale with the empty server and loaded Switch together. When adding server ice, temporarily set the closed Switch on a stable heat-safe stand, add ice to the server, then replace the brewer without re-taring. The combined target includes all previous additions. Wait until the brewer ice melts before opening, and allow extra time for draining if needed.
+
+- **0:00** Close • pour hot water to 150 g
+- **0:20** Stir the slurry gently back and forth
+- **1:45** Keep closed • add the first ice into the slurry to reach 190 g
+- **1:50** Stir gently back and forth to melt the ice
+- **2:15** Lift the Switch, add the second ice to the server, and replace the brewer. Combined target 230 g
+- **2:35** Keep closed • stir until the brewer ice melts
+- **3:00** When the brewer ice has melted, open and drain onto the server ice
+- **3:30** Once drained, stir to melt remaining server ice and serve

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 6,
+  "revision": 7,
   "grinders": [
     {
       "id": "q2",
@@ -3255,6 +3255,116 @@
       "notes": "For 16 g coffee, use 80 g ice and 160 g brewing water. BrewCadence adapts Sherry Hsu’s hot Sherrycipe. Keep her timing and circular pours, then finish with a centre pour. Start at K-Ultra 7.0 and 93°C. Try a finer grind if the cup tastes thin. The Coffee Chronicler video shows the hot recipe. Zero the scale with the empty server and loaded Switch together. Lift the Switch, add preweighed ice and replace the Switch. Keep the ice weight on the scale. The timer includes 15 seconds for setup.",
       "videoId": "wCNxPYyGWoo",
       "videoAuthor": "The Coffee Chronicler"
+    },
+    {
+      "id": "switch-iced-doc-hazelnut-full-ice-melt",
+      "brewer": "Hario Switch",
+      "name": "doc Hazelnut · Japanese iced Full Ice Melt",
+      "author": "doc Hazelnut",
+      "dose": 15,
+      "maxDose": 15,
+      "ratio": 15.333333333333334,
+      "grinder": "k6",
+      "clicks": 80,
+      "temperature": 96,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Close switch • pour hot water evenly to",
+          "water": 0.6521739130434783,
+          "valve": "closed"
+        },
+        {
+          "seconds": 20,
+          "action": "Stir the slurry gently back and forth",
+          "water": 0.0
+        },
+        {
+          "seconds": 105,
+          "action": "Keep closed • add first batch of ice directly to the slurry until",
+          "water": 0.8260869565217391
+        },
+        {
+          "seconds": 110,
+          "action": "Stir gently back and forth to melt the ice",
+          "water": 0.0
+        },
+        {
+          "seconds": 135,
+          "action": "Lift Switch onto a stable stand • add second batch of ice to server and replace Switch. Combined target",
+          "water": 1.0
+        },
+        {
+          "seconds": 155,
+          "action": "Keep closed • stir until the ice in the brewer melts",
+          "water": 0.0
+        },
+        {
+          "seconds": 180,
+          "action": "Once the ice in the brewer has melted, open and drain onto the server ice",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 210,
+          "action": "Once drained, stir to melt any remaining server ice and serve",
+          "water": 0.0
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=BtL5ZTIYY08",
+      "notes": "For 15 g coffee, use 150 g hot water and about 40 g ice in the closed Switch, plus 40 g ice in the server (230 g total; source gives 220–240 g). Unlike a conventional iced brew, the first ice addition contacts the grounds. The video shows a single hot pour, back-and-forth spoon agitation, then the two ice additions. Timed prompts are approximate BrewCadence cues estimated from the demonstration, not exact creator timings. BrewCadence suggests 96°C and 80 KINGrinder K6 clicks from calibrated zero; the creator's temperature and grind setting could not be verified. Zero the scale with the empty server and loaded Switch together. For the second ice addition, lift the closed Switch to a stable heat-safe stand, add the ice to the server and replace the brewer without re-taring. Pause or allow extra time if the first ice has not melted or draining takes longer.",
+      "videoId": "BtL5ZTIYY08",
+      "videoAuthor": "doc Hazelnut"
+    },
+    {
+      "id": "hario-switch-doc-hazelnut-super-aroma",
+      "brewer": "Hario Switch",
+      "name": "doc Hazelnut · Super Aroma & Super Simple",
+      "author": "doc Hazelnut",
+      "dose": 15,
+      "maxDose": 15,
+      "ratio": 16,
+      "grinder": "c40",
+      "clicks": 27,
+      "temperature": 90,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Close switch • pour moderately to",
+          "water": 0.75,
+          "valve": "closed"
+        },
+        {
+          "seconds": 25,
+          "action": "Stir firmly back and forth, not in circles, until 0:50",
+          "water": 0.0
+        },
+        {
+          "seconds": 50,
+          "action": "Stop stirring • keep closed and steep",
+          "water": 0.0
+        },
+        {
+          "seconds": 90,
+          "action": "Open switch • drain completely before the next pour",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 120,
+          "action": "Once drained, keep open • pour to",
+          "water": 1.0
+        },
+        {
+          "seconds": 150,
+          "action": "Once fully drained, aerate and serve",
+          "water": 0.0
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=rix6EqhNxrU",
+      "notes": "The creator uses 12.5 g coffee and 200 g water at 90°C; BrewCadence scales the 150 g closed immersion pour and 50 g open percolation pour to 180 g and 60 g for 15 g (1:16). The creator specifies 25 Comandante Tiger Shark clicks or 27 Hammerhead/Nitro Blade clicks, about 700 μm by the Honest Coffee Guide chart. The reference grinder is the C40 with standard clicks, and conversions are estimates. Use CAFEC T-90 or a suitable similarly textured filter. Stir firmly back and forth after the first pour until 0:50, steep until 1:30, open and drain completely before the second pour. The 0:25 stir-start, 2:00 final-pour and 2:30 finish cues are BrewCadence estimates; pause or wait for complete drainage if needed. Aerate before serving. The creator suggests this method for floral and experimentally processed coffees.",
+      "videoId": "rix6EqhNxrU",
+      "videoAuthor": "doc Hazelnut"
     }
   ]
 }
