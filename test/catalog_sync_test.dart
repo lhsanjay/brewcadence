@@ -14,7 +14,7 @@ Catalog updated() {
   final data = jsonDecode(bundled) as Map<String, dynamic>;
   data['revision']++;
   final rows = data['recipes'] as List;
-  rows.first['name'] = 'Updated morning press';
+  rows.first['name'] = 'Updated half & half';
   rows.add({...rows.first as Map, 'id': 'extra', 'name': 'Extra brew'});
   return Catalog.parse(jsonEncode(data));
 }
@@ -44,8 +44,8 @@ void main() {
       await tester.pumpAndSettle();
       request.complete(updated());
       await tester.pumpAndSettle();
-      expect(find.text('Updated morning press'), findsOneWidget);
-      expect(find.text('15 g coffee'), findsOneWidget);
+      expect(find.text('Updated half & half'), findsOneWidget);
+      expect(find.text('16 g coffee'), findsOneWidget);
       expect(find.text('★ KINGrinder K6'), findsOneWidget);
       await tester.tap(find.text('Recipe'));
       await tester.pumpAndSettle();
@@ -77,7 +77,7 @@ void main() {
     );
     await tester.pageBack();
     await tester.pumpAndSettle();
-    expect(find.text('Updated morning press'), findsOneWidget);
+    expect(find.text('Updated half & half'), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
   });
 
@@ -93,11 +93,11 @@ void main() {
       await tester.enterText(find.byType(TextField), 'extra');
       await tester.pumpAndSettle();
       expect(find.text('Extra brew'), findsNothing);
-      await tester.enterText(find.byType(TextField), 'long');
+      await tester.enterText(find.byType(TextField), 'full immersion');
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Long steep'));
+      await tester.tap(find.text('Full immersion'));
       await tester.pumpAndSettle();
-      expect(find.text('Long steep'), findsOneWidget);
+      expect(find.text('Full immersion'), findsOneWidget);
       expect(
         tester.widget<Home>(find.byType(Home)).catalog.revision,
         catalog.revision + 1,

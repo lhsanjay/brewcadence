@@ -44,8 +44,9 @@ Each row shows the default dose, total water, starting temperature and timer len
 | [Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) | 20 g | 100 g ice + 180 g hot | 90 °C | 3:15 |
 | [Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)](https://www.youtube.com/watch?v=wCNxPYyGWoo) | 16 g | 80 g ice + 160 g hot | 93 °C | 2:15 |
 | [doc Hazelnut · Japanese iced Full Ice Melt](https://www.youtube.com/watch?v=BtL5ZTIYY08) | 15 g | 150 g hot + 40 g brewer ice + 40 g server ice | 96 °C | 3:30 |
+| [Close Bloom](hario-switch.md#close-bloom) | 15 g | 225 g | 92 °C | 2:45 |
 
-[Step-by-step pours and valve positions for twelve hot and seven iced recipes](hario-switch.md)
+[Step-by-step pours and valve positions for thirteen hot and seven iced recipes](hario-switch.md)
 
 ## V60
 

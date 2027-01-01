@@ -12,19 +12,25 @@ class SelectionField<T extends Object> extends StatelessWidget {
     required this.onChanged,
     this.contextLabel,
     this.hint,
+    this.trailing,
+    this.currentFirst = true,
     this.searchNoun,
   });
 
   final String label;
   final String? contextLabel, searchNoun, hint;
   final IconData icon;
+  final Widget? trailing;
+  final bool currentFirst;
   final T current;
   final List<T> options;
   final String Function(T) title, detail;
   final ValueChanged<T> onChanged;
 
   Future<void> _open(BuildContext context) async {
-    final ordered = [current, ...options.where((item) => item != current)];
+    final ordered = currentFirst
+        ? [current, ...options.where((item) => item != current)]
+        : options;
     final picked = await showModalBottomSheet<T>(
       context: context,
       useSafeArea: true,
@@ -89,6 +95,7 @@ class SelectionField<T extends Object> extends StatelessWidget {
                   ],
                 ),
               ),
+              if (trailing != null) trailing!,
               const SizedBox(width: 8),
               Icon(
                 Icons.unfold_more_rounded,

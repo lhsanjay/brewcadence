@@ -54,15 +54,15 @@ void main() {
     () {
       for (final edit in <void Function(Map<String, dynamic>)>[
         (d) => d['schema'] = 2,
-        (d) => d['recipes'][1]['author'] = '',
-        (d) => d['recipes'][1].remove('videoAuthor'),
+        (d) => d['recipes'][0]['author'] = '',
+        (d) => d['recipes'][0].remove('videoAuthor'),
         (d) => d['grinders'][0]['source'] = 'file:///private',
         (d) => d['grinders'][1]['id'] = d['grinders'][0]['id'],
         (d) => d['grinders'][1]['travel'] = 0,
         (d) => d['recipes'][0]['grinder'] = 'missing',
         (d) => d['recipes'][0]['steps'][1]['seconds'] = 0,
-        (d) => d['recipes'][0]['steps'][0]['water'] = 0.5,
-        (d) => d['recipes'][1]['videoId'] = '" onload="',
+        (d) => d['recipes'][0]['steps'][0]['water'] = 1.0,
+        (d) => d['recipes'][0]['videoId'] = '" onload="',
         (d) => d['profiles'][0]['samples'][1][1] = 0,
       ]) {
         expect(() => Catalog.parse(changed(edit)), throwsFormatException);

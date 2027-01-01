@@ -1,4 +1,4 @@
-# Hario Switch · 12 hot methods and 7 iced recipes
+# Hario Switch · 13 hot methods and 7 iced recipes
 
 [BrewCadence](../README.md#recipe-library) also includes Full immersion and Bloom then steep.
 
@@ -8,6 +8,7 @@ BrewCadence adapts the methods below into timed prompts. Suggested temperatures,
 
 | Method | Coffee | Water | Start | Source |
 | --- | ---: | ---: | ---: | --- |
+| [Close Bloom](#close-bloom) | 15 g | 225 g | 92°C | House recipe |
 | [Pañña Coffee · Sunda Gesha](#panna-sunda-gesha) | 13 g | 200 g | 88°C | [Pañña Coffee on Instagram](https://www.instagram.com/p/DZ4oj5bCfaj/?hl=en&img_index=3) |
 | [Coffee Chronicler · Half & half](#method-1) | 15 g | 240 g | 93°C | [The Coffee Chronicler](https://coffeechronicler.com/hario-switch/) |
 | [Sherry Hsu · Sherrycipe](#method-2) | 16 g | 240 g | 93°C | [The Coffee Chronicler on YouTube](https://www.youtube.com/watch?v=wCNxPYyGWoo) |
@@ -27,6 +28,17 @@ BrewCadence adapts the methods below into timed prompts. Suggested temperatures,
 | [Tetsu Kasuya · Japanese iced Devil (BrewCadence adaptation)](#switch-iced-devil) | 20 g | 100 g ice + 180 g hot | 90 °C | [Source](https://klaire.codes/coffee/coffee/tetsu-kasuya-hario-switch-god-devil/) |
 | [Sherry Hsu · Japanese iced Sherrycipe (BrewCadence adaptation)](#switch-iced-sherry) | 16 g | 80 g ice + 160 g hot | 93 °C | [Source](https://www.youtube.com/watch?v=wCNxPYyGWoo) |
 | [doc Hazelnut · Japanese iced Full Ice Melt](#switch-iced-doc-hazelnut-full-ice-melt) | 15 g | 150 g hot + 40 g brewer ice + 40 g server ice | 96 °C | [Source](https://www.youtube.com/watch?v=BtL5ZTIYY08) |
+
+## Close Bloom
+
+**15 g coffee · 225 g water · 1:15** · Suggested starting temperature of 92°C.
+
+- **0:00** Close the switch and pour 45 g. Let the coffee bloom.
+- **0:30** Open the switch and drain for 15 seconds.
+- **0:45** Keep the switch open and pour steadily to 90 g total by 1:15.
+- **1:15** Close the switch, pour to 225 g total and steep until 2:00.
+- **2:00** Open the switch and let the coffee drain.
+- **Around 2:45** Serve once drained. The finish time is an estimate.
 
 <a id="panna-sunda-gesha"></a>
 

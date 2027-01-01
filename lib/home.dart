@@ -88,6 +88,16 @@ class _HomeState extends State<Home> {
     (g) => stars.contains(g.name),
     orElse: () => model('q2'),
   );
+  late final favoriteRecipes =
+      (widget.storage.getStringList('favoriteRecipes') ?? []).toSet();
+
+  Future<void> toggleFavorite() async {
+    setState(() {
+      if (!favoriteRecipes.remove(recipe.id)) favoriteRecipes.add(recipe.id);
+    });
+    await widget.storage.setStringList('favoriteRecipes', favoriteRecipes.toList());
+  }
+
   late Recipe recipe = catalog.recipes.first;
   late int grams = recipe.dose;
 
@@ -362,6 +372,7 @@ class _HomeState extends State<Home> {
             label: 'Brewer',
             icon: Icons.coffee_outlined,
             current: recipe.brewer,
+            currentFirst: false,
             options: byBrewer.keys.toList(),
             title: (brewer) => brewer,
             detail: (brewer) => '${byBrewer[brewer]!.length} recipes',
@@ -373,10 +384,26 @@ class _HomeState extends State<Home> {
             contextLabel: '${recipe.brewer} recipes',
             icon: Icons.menu_book_outlined,
             current: recipe,
-            options: byBrewer[recipe.brewer]!,
+            currentFirst: false,
+            trailing: IconButton(
+              tooltip: favoriteRecipes.contains(recipe.id)
+                  ? 'Remove recipe from favorites'
+                  : 'Add recipe to favorites',
+              onPressed: toggleFavorite,
+              icon: Icon(
+                favoriteRecipes.contains(recipe.id)
+                    ? Icons.star
+                    : Icons.star_outline,
+              ),
+            ),
+            options: [
+              for (final favorite in [true, false])
+                for (final r in byBrewer[recipe.brewer]!)
+                  if (favoriteRecipes.contains(r.id) == favorite) r,
+            ],
             title: (r) => r.name,
             detail: (r) =>
-                '${r.dose} g   •   1:${r.ratioLabel}   •   ${clock(r.steps.last.$1)}',
+                '${favoriteRecipes.contains(r.id) ? "★ " : ""}${r.dose} g   •   1:${r.ratioLabel}   •   ${clock(r.steps.last.$1)}',
             onChanged: selectRecipe,
           ),
         ],

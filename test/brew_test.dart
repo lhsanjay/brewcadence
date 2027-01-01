@@ -111,8 +111,8 @@ void main() {
   });
 
   test('Switch scales cumulative pours', () {
-    expect(recipes[1].instruction(0, 20), endsWith('160 g'));
-    expect(recipes[1].instruction(1, 20), endsWith('320 g'));
+    expect(recipes.first.instruction(0, 20), endsWith('160 g'));
+    expect(recipes.first.instruction(1, 20), endsWith('320 g'));
   });
 
   testWidgets('brewer selection, dose, pause and reset', (tester) async {
@@ -130,8 +130,7 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    await tap('Brewer');
-    await tap('Hario Switch');
+    expect(find.text('Hario Switch'), findsOneWidget);
     await tester.tap(find.byTooltip('Increase g coffee'));
     await tester.pumpAndSettle();
     expect(find.text('256 g'), findsOneWidget);

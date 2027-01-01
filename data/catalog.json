@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 8,
+  "revision": 9,
   "grinders": [
     {
       "id": "q2",
@@ -579,40 +579,6 @@
   ],
   "recipes": [
     {
-      "id": "aeropress-morning-press",
-      "brewer": "AeroPress",
-      "name": "Morning press",
-      "dose": 14,
-      "maxDose": 16,
-      "ratio": 14,
-      "grinder": "q2",
-      "clicks": 42,
-      "temperature": 90,
-      "steps": [
-        {
-          "seconds": 0,
-          "action": "Stand upright • pour to",
-          "water": 1.0
-        },
-        {
-          "seconds": 10,
-          "action": "Stir gently and fit plunger",
-          "water": 0.0
-        },
-        {
-          "seconds": 90,
-          "action": "Press slowly",
-          "water": 0.0
-        },
-        {
-          "seconds": 120,
-          "action": "Serve",
-          "water": 0.0
-        }
-      ],
-      "origin": "house"
-    },
-    {
       "id": "hario-switch-coffee-chronicler-half-half",
       "brewer": "Hario Switch",
       "name": "Coffee Chronicler · Half & half",
@@ -652,6 +618,40 @@
       "source": "https://coffeechronicler.com/hario-switch/",
       "notes": "Standard timing, scaled to 15 g. BrewCadence suggests 93°C.",
       "videoId": "68ZOXrXbVHc"
+    },
+    {
+      "id": "aeropress-morning-press",
+      "brewer": "AeroPress",
+      "name": "Morning press",
+      "dose": 14,
+      "maxDose": 16,
+      "ratio": 14,
+      "grinder": "q2",
+      "clicks": 42,
+      "temperature": 90,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Stand upright • pour to",
+          "water": 1.0
+        },
+        {
+          "seconds": 10,
+          "action": "Stir gently and fit plunger",
+          "water": 0.0
+        },
+        {
+          "seconds": 90,
+          "action": "Press slowly",
+          "water": 0.0
+        },
+        {
+          "seconds": 120,
+          "action": "Serve",
+          "water": 0.0
+        }
+      ],
+      "origin": "house"
     },
     {
       "id": "v60-three-pours",
@@ -3398,6 +3398,55 @@
       "notes": "The creator uses 12.5 g coffee and 200 g water at 90°C; BrewCadence scales the 150 g closed immersion pour and 50 g open percolation pour to 180 g and 60 g for 15 g (1:16). The creator specifies 25 Comandante Tiger Shark clicks or 27 Hammerhead/Nitro Blade clicks, about 700 μm by the Honest Coffee Guide chart. The reference grinder is the C40 with standard clicks, and conversions are estimates. Use CAFEC T-90 or a suitable similarly textured filter. Stir firmly back and forth after the first pour until 0:50, steep until 1:30, open and drain completely before the second pour. The 0:25 stir-start, 2:00 final-pour and 2:30 finish cues are BrewCadence estimates; pause or wait for complete drainage if needed. Aerate before serving. The creator suggests this method for floral and experimentally processed coffees.",
       "videoId": "rix6EqhNxrU",
       "videoAuthor": "doc Hazelnut"
+    },
+    {
+      "id": "hario-switch-close-bloom",
+      "brewer": "Hario Switch",
+      "name": "Close Bloom",
+      "dose": 15,
+      "maxDose": 20,
+      "ratio": 15,
+      "grinder": "q2",
+      "clicks": 51,
+      "temperature": 92,
+      "steps": [
+        {
+          "seconds": 0,
+          "action": "Close switch • bloom to",
+          "water": 0.2,
+          "valve": "closed"
+        },
+        {
+          "seconds": 30,
+          "action": "Open switch and drain",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 45,
+          "action": "Stay open • pour to",
+          "water": 0.4,
+          "valve": "open"
+        },
+        {
+          "seconds": 75,
+          "action": "Close switch • pour to",
+          "water": 1.0,
+          "valve": "closed"
+        },
+        {
+          "seconds": 120,
+          "action": "Open switch and drain",
+          "water": 0.0,
+          "valve": "open"
+        },
+        {
+          "seconds": 165,
+          "action": "Serve once drained",
+          "water": 0.0
+        }
+      ],
+      "origin": "house"
     }
   ]
 }

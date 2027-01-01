@@ -7,6 +7,32 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'fixture.dart';
 
 void main() {
+  testWidgets('recipe stars persist, sort first and can be removed', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    Future<void> tap(Finder target) async {
+      await tester.tap(target);
+      await tester.pumpAndSettle();
+    }
+
+    await tester.pumpWidget(BrewCadence(catalog, prefs));
+    await tap(find.text('Recipe'));
+    await tester.enterText(find.byType(TextField), 'Close Bloom');
+    await tester.pumpAndSettle();
+    await tap(find.text('Close Bloom'));
+    await tap(find.byTooltip('Add recipe to favorites'));
+    expect(prefs.getStringList('favoriteRecipes'), ['hario-switch-close-bloom']);
+
+    await tester.pumpWidget(const SizedBox());
+    await tester.pumpWidget(BrewCadence(catalog, prefs));
+    await tap(find.text('Recipe'));
+    final first = find.byType(ListTile).first;
+    expect(find.descendant(of: first, matching: find.text('Close Bloom')), findsOneWidget);
+    await tap(find.text('Close Bloom'));
+    await tap(find.byTooltip('Remove recipe from favorites'));
+    expect(prefs.getStringList('favoriteRecipes'), isEmpty);
+  });
+
   testWidgets('search a 20-brewer list and select the last result', (tester) async {
     tester.view.physicalSize = const Size(360, 740);
     tester.view.devicePixelRatio = 1;
@@ -44,10 +70,9 @@ void main() {
     addTearDown(tester.view.reset);
     SharedPreferences.setMockInitialValues({'appearance': 'dark'});
     await tester.pumpWidget(BrewCadence(catalog, await SharedPreferences.getInstance()));
-    for (final text in ['Brewer', 'Hario Switch', 'Recipe']) {
-      await tester.tap(find.text(text));
-      await tester.pumpAndSettle();
-    }
+    expect(find.text('Hario Switch'), findsOneWidget);
+    await tester.tap(find.text('Recipe'));
+    await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField), 'sherry');
     await tester.pumpAndSettle();
     expect(find.textContaining('16 g   •   1:15'), findsNWidgets(2));
