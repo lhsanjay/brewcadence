@@ -95,7 +95,7 @@ class SelectionField<T extends Object> extends StatelessWidget {
                   ],
                 ),
               ),
-              if (trailing != null) trailing!,
+              ?trailing,
               const SizedBox(width: 8),
               Icon(
                 Icons.unfold_more_rounded,
