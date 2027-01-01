@@ -17,7 +17,7 @@ void main() {
 
     await tester.pumpWidget(BrewCadence(catalog, prefs));
     await tap(find.text('Recipe'));
-    await tester.enterText(find.byType(TextField), 'Close Bloom');
+    await tester.enterText(find.byType(TextField), 'close bl');
     await tester.pumpAndSettle();
     await tap(find.text('Close Bloom'));
     await tap(find.byTooltip('Add recipe to favorites'));
